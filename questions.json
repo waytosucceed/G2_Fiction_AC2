@@ -1,0 +1,202 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Who is the main character in the story?",
+    "options": [
+      "A bird",
+      "A cloud",
+      "A rainbow"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Where did Puffy live?",
+    "options": [
+      "In a forest",
+      "High in the blue sky",
+      "Near a river"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "How did Puffy feel at the beginning of the story?",
+    "options": [
+      "Shy",
+      "Proud",
+      "Angry"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What did the other clouds like to do?",
+    "options": [
+      "Sleep quietly",
+      "Watch the world below",
+      "Race and change shapes"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What problem did Puffy notice one day?",
+    "options": [
+      "A dry field",
+      "A noisy storm",
+      "A dark sky"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "How did the plants in the field look?",
+    "options": [
+      "Bright and happy",
+      "Sad and thirsty",
+      "Tall and strong"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "What made Puffy decide to help?",
+    "options": [
+      "Fear",
+      "Bravery",
+      "Anger"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "What did Puffy do to help the field?",
+    "options": [
+      "Sprinkled rain",
+      "Blew strong winds",
+      "Made thunder"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "What happened to Puffy before it rained?",
+    "options": [
+      "He became smaller",
+      "He disappeared",
+      "He grew a little darker"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "What lesson does the story teach?",
+    "options": [
+      "Fast is always best",
+      "Helping others makes you proud",
+      "Even small ones can do important things"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "What is fiction writing?",
+    "options": [
+      "Writing that tells only facts",
+      "Writing that uses imagination and made-up ideas",
+      "Writing that gives instructions"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which of these is an example of fiction?",
+    "options": [
+      "A story about a talking dog",
+      "A weather report",
+      "A history book"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Who are the characters in a fictional story?",
+    "options": [
+      "Only real people",
+      "The writer and reader",
+      "The people, animals, or objects in the story"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "What is the setting of a story?",
+    "options": [
+      "The lesson of the story",
+      "Where and when the story happens",
+      "The ending of the story"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Which part of a story introduces the characters and setting?",
+    "options": [
+      "Beginning",
+      "Middle",
+      "Ending"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "What usually happens in the middle of a fiction story?",
+    "options": [
+      "The lesson is told",
+      "The problem appears, and actions happen",
+      "The characters are introduced"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "What is the ending of a story?",
+    "options": [
+      "To introduce characters",
+      "To solve the problem and share the lesson",
+      "To create a problem"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "What is a problem in a fiction story?",
+    "options": [
+      "A challenge the character faces",
+      "A mistake in writing",
+      "The title of the story"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "What is a solution in a story?",
+    "options": [
+      "The lesson at the end",
+      "The setting of the story",
+      "How the problem is solved"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "What lesson does a fiction story often teach?",
+    "options": [
+      "A rule from school",
+      "A moral or message",
+      "A science fact"
+    ],
+    "correct": 1
+  }
+]
